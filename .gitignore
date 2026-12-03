@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+**/google-services.json
+.firebaserc
+.firebase/
+firebase-debug*.log
+firestore-debug*.log
+emulator-data/
